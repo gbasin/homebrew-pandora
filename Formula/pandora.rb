@@ -1,8 +1,8 @@
 class Pandora < Formula
   desc "A scheduler that routes a repository's heavy commands off the machine agents type on"
   homepage "https://github.com/gbasin/pandora"
-  url "https://github.com/gbasin/pandora/releases/download/v0.3.34/pandora-0.3.34.tar.gz"
-  sha256 "90409561fb8ed1bd106a1706f609b06805f37c448ae028023b236a3f9e4f8022"
+  url "https://github.com/gbasin/pandora/releases/download/v0.3.35/pandora-0.3.35.tar.gz"
+  sha256 "e3e53a2a771fc9cdbbeda8a5f084c971ee02ad8b31da69f1b5938a604e13c6ed"
   license "MIT"
 
   depends_on "python@3.13"
